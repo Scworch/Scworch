@@ -35,7 +35,7 @@ I'm a **Web & UI/UX Designer** with a habit of shitting out GitHub projects.
 </p>
 
 <p align="center">
-  <sub>These are the tools chat geepeetee uses while I supervise, while I'm gooning to Zenless Zone Zero hentai.</sub>
+  <sub>These are the tools chat geepeetee uses while I'm gooning to Zenless Zone Zero porn.</sub>
 </p>
 
 ## GitHub activity
