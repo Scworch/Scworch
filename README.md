@@ -1,6 +1,12 @@
 <div align="center">
+    <img
+    src="https://anbt.online/api/public/avatar/33fc6cf8-8361-4b7c-979f-84793308b491"
+    width="360"
+    height="360"
+    alt="Scworch avatar"
+  />
   <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Caveat&amp;weight=600&amp;size=88&amp;duration=1&amp;pause=0&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=115&amp;lines=Scworch&amp;repeat=false" alt="Scworch" />
+    <img src="https://readme-typing-svg.demolab.com?font=Caveat&amp;weight=600&amp;size=88&amp;duration=1&amp;pause=0&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=115&amp;lines=Scworch%E2%80%89&amp;repeat=false" alt="Scworch"/>
   </h1>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=3000&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=WEB+%26+UI%2FUX+DESIGNER;VIBE+CODER;DESIGNING+PIXELS%2C+NEGOTIATING+WITH+AI;CHATGPT+MAKE+ME+COOL+README+MAKE+NO+MISTAKES" alt="Web and UI/UX Designer · Vibe Coder · Designing pixels and negotiating with AI" />
   <p><b>$0 spent on AI (I live on free plans)</b></p>
